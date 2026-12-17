@@ -12,20 +12,20 @@ Analyze suspicious network activity.
 Display normal and unusual activities.
 
 ## Data Structures Used
-2D Array (List)
- Searching
-Data Storage
+2D Array (List),
+ Searching,
+Data Storage.
 
 ## Technologies Used
- Python
- Flask
- HTML
- CSS
+ Python,
+ Flask,
+ HTML,
+ CSS.
 
 ## Project Files
- Source Code
- Project Presentation
- Project Report
+ Source Code,
+ Project Presentation,
+ Project Report.
 
 ## Purpose
 The purpose of this project is to demonstrate the practical implementation of Data Structures and their applications in cybersecurity.
